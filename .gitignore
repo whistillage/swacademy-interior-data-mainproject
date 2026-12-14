@@ -17,3 +17,9 @@ __pycache__/
 
 # 정리해 둔 예전 결과물
 archive/
+
+# 평가용 공간 사진 (Pinterest·Instagram 등에서 저장한 것, 재배포하지 않음: README '데이터 이용 주의'). 이 컴퓨터에만 둔다
+eval-rooms/**/*.jpeg
+eval-rooms/**/*.jpg
+eval-rooms/**/*.png
+eval-rooms/**/*.webp
