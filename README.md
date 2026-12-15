@@ -14,7 +14,7 @@
 
 ## 저장소에 없는 것
 
-데이터와 결과물은 용량이 크고, 일부는 재배포가 안 되어서 깃에 올리지 않습니다(`.gitignore`). 클론하면 스크립트, 보고서, 라벨 파일만 받습니다.
+데이터와 결과물은 용량이 크고, 일부는 재배포가 안 되어서 깃에 올리지 않습니다(`.gitignore`). 클론하면 스크립트와 라벨 파일만 받습니다.
 
 | 폴더 | 내용 | 구하는 방법 |
 |---|---|---|
@@ -47,7 +47,7 @@
 | 방 꾸미기 | `out/interior_v4b_room_mu3` (상품 19,181 / 사용자 54,457) | `out/spike/interior_room_v4b_mu3_photo` (20261209-170656_spike-ar007+photo) |
 | 백엔드 카탈로그 | `out/interior_v4a` 지식그래프 → `out/backend` (상품 75,555 / 추천 대상 35,288) | |
 
-학습 결과는 루트의 `SPiKE_interior_*_학습_결과_보고서.pdf`와 `results_*.md`, 평가 결과는 `interim/v4eval/report_*.txt`에 있습니다.
+평가 결과는 `interim/v4eval/report_*.txt`에 있습니다.
 
 ## 환경
 

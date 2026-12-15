@@ -45,7 +45,7 @@ GLAZED_MATERIALS = {"Porcelain", "Ceramic", "Stoneware", "Melamine"}
 METAL_MATERIALS = {"Stainless Steel", "Metal"}
 
 # 상품 10개 미만 카테고리 → 같은 부모(Glassware & Drinkware) 아래 이미 있는 가장 가까운 카테고리
-# (SPiKE 학습 결과 보고서 6.5절 「개선 사항」 3.2: 아주 작은 카테고리 노드). --merge-small-categories 일 때만
+# (아주 작은 카테고리 노드). --merge-small-categories 일 때만
 MIN_CATEGORY_ITEMS = 10
 CATEGORY_MERGE = {
     "Sake Cups": "Sake Sets",
@@ -204,9 +204,9 @@ def main():
     parser.add_argument("--drop-default-matte", action="store_true",
                         help="나무만으로 된 상품과 조화의 Matte 를 뺀다 (방 꾸미기 v1, 거대 노드 방지)")
     parser.add_argument("--link-base-color", action="store_true",
-                        help="세부 색상(Walnut)이 있어도 큰 색상(Brown)에 has_color 를 같이 잇는다 (보고서 6.5절 3.1)")
+                        help="세부 색상(Walnut)이 있어도 큰 색상(Brown)에 has_color 를 같이 잇는다")
     parser.add_argument("--merge-small-categories", action="store_true",
-                        help=f"상품 {MIN_CATEGORY_ITEMS}개 미만 카테고리를 CATEGORY_MERGE 대로 합친다 (보고서 6.5절 3.2)")
+                        help=f"상품 {MIN_CATEGORY_ITEMS}개 미만 카테고리를 CATEGORY_MERGE 대로 합친다")
     parser.add_argument("--include-uninteracted", action="store_true",
                         help="상호작용이 없는 상품도 넣음 (방 꾸미기 카탈로그: k-core 를 통과 못 한 소품도 추천 대상)")
     parser.add_argument("--names", default=None, help="상품명 대응 파일 (fix_names.py 결과, item_id → 이름)")
